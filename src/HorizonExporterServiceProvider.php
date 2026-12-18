@@ -10,6 +10,7 @@ use RenokiCo\HorizonExporter\Metrics\JobsRuntime;
 use RenokiCo\HorizonExporter\Metrics\JobsThroughput;
 use RenokiCo\HorizonExporter\Metrics\MasterStatus;
 use RenokiCo\HorizonExporter\Metrics\MasterSupervisorsStatus;
+use RenokiCo\HorizonExporter\Metrics\QueuesOldestPendingAge;
 use RenokiCo\HorizonExporter\Metrics\QueuesRuntime;
 use RenokiCo\HorizonExporter\Metrics\QueuesThroughput;
 use RenokiCo\LaravelExporter\Exporter;
@@ -27,6 +28,7 @@ class HorizonExporterServiceProvider extends ServiceProvider
         JobsThroughput::class,
         MasterStatus::class,
         MasterSupervisorsStatus::class,
+        QueuesOldestPendingAge::class,
         QueuesRuntime::class,
         QueuesThroughput::class,
     ];
