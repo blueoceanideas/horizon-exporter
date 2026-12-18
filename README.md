@@ -51,6 +51,10 @@ laravel_horizon_queue_runtime{queue="default"} 41.085
 # TYPE laravel_horizon_queue_throughput gauge
 laravel_horizon_queue_throughput{queue="default"} 4
 
+# HELP laravel_horizon_queue_oldest_pending_age_seconds Get the seconds the oldest pending job has waited, by queue (0 when the queue is empty).
+# TYPE laravel_horizon_queue_oldest_pending_age_seconds gauge
+laravel_horizon_queue_oldest_pending_age_seconds{queue="default"} 12.5
+
 # HELP laravel_horizon_job_runtime Get total workload runtime by job name.
 # TYPE laravel_horizon_job_runtime gauge
 laravel_horizon_job_runtime{job="RenokiCo\\HorizonExporter\\Test\\Jobs\\BasicJob"} 53.666666666667

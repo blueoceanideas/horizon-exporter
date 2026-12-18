@@ -26,4 +26,18 @@ return [
 
     'include_snapshots' => (bool) env('HORIZON_EXPORTER_SNAPSHOTS', true),
 
+    /*
+    |--------------------------------------------------------------------------
+    | Queue Connection
+    |--------------------------------------------------------------------------
+    |
+    | The queue connection whose Redis holds the pending lists read for
+    | horizon_queue_oldest_pending_age_seconds. Null reads the default
+    | queue connection. A connection that is not a Redis queue reports
+    | no ages.
+    |
+    */
+
+    'queue_connection' => env('HORIZON_EXPORTER_QUEUE_CONNECTION'),
+
 ];
